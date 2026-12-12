@@ -16,21 +16,21 @@ Likely future folders: `avatars/`, `logos/`, `banners/`, `backgrounds/`, `sounds
 
 ### Notification icons
 
-`icons/notification/` holds 512x512 transparent PNGs. The logo is scaled to fit within 336 px and centered, leaving an 88 px margin, so iOS rounded or circular masks do not clip it.
+`icons/notification/` holds 512x512 transparent PNGs. The logo is scaled to fit within 400 px and centered, leaving an 56 px margin, so iOS rounded or circular masks do not clip it.
 
 ## Usage
 
 Always link a tag, never `main`, so a URL never changes under you:
 
 ```
-https://cdn.jsdelivr.net/gh/Vuldren/assets@v1.0.0/icons/notification/truenas.png
+https://cdn.jsdelivr.net/gh/Vuldren/assets@v1.0.1/icons/notification/truenas.png
 ```
 
 Example (Bark):
 
 ```
 curl -X POST https://api.day.app/push -H 'Content-Type: application/json' \
-  -d '{"device_key":"KEY","title":"Hi","body":"Hi","icon":"https://cdn.jsdelivr.net/gh/Vuldren/assets@v1.0.0/icons/notification/truenas.png"}'
+  -d '{"device_key":"KEY","title":"Hi","body":"Hi","icon":"https://cdn.jsdelivr.net/gh/Vuldren/assets@v1.0.1/icons/notification/truenas.png"}'
 ```
 
 To change or add an asset, commit it and create a new tag (`v1.1.0`); old tags and their URLs keep working.

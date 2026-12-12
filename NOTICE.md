@@ -4,7 +4,7 @@ All product names, logos and trademarks are the property of their respective own
 
 ## icons/notification/
 
-Derived from the colored PNG logos in [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (`homarr-labs/dashboard-icons`, Apache License 2.0, copy in [licenses/dashboard-icons-Apache-2.0.txt](licenses/dashboard-icons-Apache-2.0.txt)), taken 2026-12-12 from `png/<name>.png`. Modification: each image was placed unchanged in a 512x512 transparent canvas, scaled to fit within 336 px and centered (padding only).
+Derived from the colored PNG logos in [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (`homarr-labs/dashboard-icons`, Apache License 2.0, copy in [licenses/dashboard-icons-Apache-2.0.txt](licenses/dashboard-icons-Apache-2.0.txt)), taken 2026-12-12 from `png/<name>.png`. Modification: each image was placed unchanged in a 512x512 transparent canvas, scaled to fit within 400 px and centered (padding only).
 
 | File | Product | Mark owner |
 | --- | --- | --- |
