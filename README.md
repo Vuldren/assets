@@ -16,7 +16,7 @@ Likely future folders: `avatars/`, `logos/`, `banners/`, `backgrounds/`, `sounds
 
 ### Notification icons
 
-`icons/notification/` holds 512x512 transparent PNGs. The logo is scaled to fit within 400 px and centered, leaving an 56 px margin, so iOS rounded or circular masks do not clip it.
+`icons/notification/` holds 512x512 transparent PNGs. The logo is scaled to fit within 400 px and centered, leaving a 56 px margin, so iOS rounded or circular masks do not clip it.
 
 ## Usage
 
